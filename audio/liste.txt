@@ -1,0 +1,200 @@
+001	Wenn du möchtest.	Eğer istersen.
+002	Wenn du Zeit hast.	Eğer vaktin varsa.
+003	Wenn es möglich ist.	Eğer mümkünse.
+004	Wenn es nicht klappt.	Eğer olmazsa.
+005	Wenn es so weitergeht.	Böyle devam ederse.
+006	Falls etwas passiert.	Olur da bir şey olursa.
+007	Falls du Hilfe brauchst.	Yardıma ihtiyacın olursa.
+008	Solange es möglich ist.	Mümkün olduğu sürece.
+009	Auch wenn es schwierig ist.	Zor olsa bile.
+010	Selbst wenn es stimmt.	Doğru olsa bile.
+011	Je nachdem.	Duruma göre.
+012	Es sei denn, ...	... olmadıkça / şu durum hariç.
+013	Egal, was passiert.	Ne olursa olsun.
+014	Das hängt davon ab.	Bu, ona bağlı.
+015	Das kommt darauf an.	Duruma bağlı.
+016	Sobald wie möglich.	Mümkün olan en kısa sürede.
+017	Sobald ich fertig bin.	İşim biter bitmez.
+018	Bevor du gehst.	Gitmeden önce.
+019	Nachdem du angekommen bist.	Vardıktan sonra.
+020	Während du wartest.	Sen beklerken.
+021	Als ich dort war.	Ben oradayken.
+022	Bis dahin.	O zamana kadar.
+023	Bis jetzt.	Şimdiye kadar.
+024	Ab sofort.	Şu andan itibaren.
+025	Ab nächster Woche.	Gelecek haftadan itibaren.
+026	Seit längerer Zeit.	Uzun zamandır.
+027	Vor Kurzem.	Kısa süre önce.
+028	In der Zwischenzeit.	Bu süre zarfında.
+029	Nach wie vor.	Hâlâ, eskisi gibi.
+030	Ab und zu.	Ara sıra.
+031	Früher oder später.	Er ya da geç.
+032	Im Laufe des Tages.	Gün içerisinde.
+033	Von Anfang an.	En başından itibaren.
+034	Beim letzten Mal.	Geçen sefer.
+035	Beim nächsten Mal.	Bir dahaki sefere.
+036	Kurz davor.	Hemen öncesinde.
+037	Gleich danach.	Hemen ardından.
+038	Noch eine Weile.	Bir süre daha.
+039	Auf einmal.	Birdenbire.
+040	Nach und nach.	Yavaş yavaş.
+041	Weil ich keine Zeit habe.	Çünkü vaktim yok.
+042	Da ich keine Zeit habe.	Vaktim olmadığı için.
+043	Das liegt daran, dass ...	Bunun sebebi ...
+044	Das kommt daher, dass ...	Bu, ... kaynaklanıyor.
+045	Aus diesem Grund.	Bu sebepten dolayı.
+046	Genau deswegen.	Tam da bu yüzden.
+047	Deshalb bin ich hier.	Bu yüzden buradayım.
+048	Das bedeutet, dass ...	Bu, ... anlamına geliyor.
+049	Das hat damit zu tun.	Bunun onunla ilgisi var.
+050	Das hat nichts damit zu tun.	Bunun onunla ilgisi yok.
+051	Es geht darum, dass ...	Mesele şu ki ...
+052	Obwohl es schwierig ist.	Zor olmasına rağmen.
+053	Trotzdem mache ich weiter.	Buna rağmen devam ediyorum.
+054	Damit nichts passiert.	Bir şey olmasın diye.
+055	Um Zeit zu sparen.	Zaman kazanmak için.
+056	Ohne etwas zu sagen.	Hiçbir şey söylemeden.
+057	Statt zu warten.	Beklemek yerine.
+058	Stattdessen.	Bunun yerine.
+059	Sonst wird es zu spät.	Yoksa çok geç olacak.
+060	Nicht nur ..., sondern auch ...	Sadece ... değil, aynı zamanda ...
+061	Ich denke, dass ...	... diye düşünüyorum.
+062	Ich glaube, dass ...	... olduğunu düşünüyorum.
+063	Ich glaube nicht, dass ...	... olduğunu sanmıyorum.
+064	Ich vermute, dass ...	... olduğunu tahmin ediyorum.
+065	Ich gehe davon aus, dass ...	... olduğunu varsayıyorum.
+066	Ich habe das Gefühl, dass ...	... gibi bir his var içimde.
+067	Meiner Meinung nach.	Bana göre.
+068	Soweit ich weiß.	Bildiğim kadarıyla.
+069	Soweit ich mich erinnere.	Hatırladığım kadarıyla.
+070	Wie du weißt.	Bildiğin gibi.
+071	Es sieht so aus, als ob ...	Görünüşe göre ...
+072	Ich bin mir nicht sicher.	Emin değilim.
+073	Ich kann mir vorstellen, dass ...	... olabileceğini düşünüyorum.
+074	Es kann sein, dass ...	... olabilir.
+075	Es könnte sein, dass ...	... olma ihtimali var.
+076	Wahrscheinlich schon.	Muhtemelen evet.
+077	Wahrscheinlich nicht.	Muhtemelen hayır.
+078	Das lässt sich schwer sagen.	Bunu söylemek zor.
+079	Im schlimmsten Fall.	En kötü ihtimalle.
+080	Sicherheitshalber.	Tedbir amaçlı.
+081	Ach so!	Ha, anladım!
+082	Na ja.	Eh, yani.
+083	Na gut.	Peki, tamam.
+084	Stimmt.	Doğru.
+085	Genau.	Aynen.
+086	Eben.	İşte, aynen öyle.
+087	Auf jeden Fall.	Kesinlikle.
+088	Auf keinen Fall.	Kesinlikle olmaz.
+089	Nicht unbedingt.	İlla öyle değil.
+090	Eigentlich schon.	Aslında evet.
+091	Eigentlich nicht.	Aslında hayır.
+092	Kann sein.	Olabilir.
+093	Das kann doch nicht sein!	Böyle bir şey olamaz!
+094	Das macht nichts.	Önemli değil.
+095	Das ist mir egal.	Benim için fark etmez.
+096	Von mir aus.	Bana uyar.
+097	Mal sehen.	Bakalım.
+098	Keine Ahnung.	Hiçbir fikrim yok.
+099	Na klar!	Tabii ki!
+100	Im Ernst?	Ciddi misin?
+101	Kein Wunder.	Şaşırmamak lazım.
+102	Zum Glück.	Neyse ki.
+103	Das klingt gut.	Kulağa iyi geliyor.
+104	Das passt schon.	Böyle de olur, sorun değil.
+105	Wird schon.	Hallolur, düzelir.
+106	Könntest du bitte ...?	Rica etsem ... yapabilir misin?
+107	Wäre es möglich ...?	... mümkün olur mu?
+108	Du brauchst nicht zu ...	... yapmana gerek yok.
+109	Du solltest lieber ...	... yapsan daha iyi olur.
+110	Du musst darauf achten.	Buna dikkat etmelisin.
+111	Denk bitte daran.	Lütfen bunu unutma.
+112	Gib mir Bescheid.	Bana haber ver.
+113	Lass mich wissen.	Bana bildir.
+114	Lass mich mal schauen.	Bir bakayım.
+115	Es wäre besser, wenn ...	... olursa daha iyi olur.
+116	Ich habe vor, ...	... yapmayı planlıyorum.
+117	Ich bin gerade dabei, ...	Şu anda ... yapıyorum.
+118	Ich bin kurz davor, ...	... yapmak üzereyim.
+119	Ich muss darüber nachdenken.	Bunun üzerine düşünmeliyim.
+120	Das steht noch nicht fest.	Bu henüz kesinleşmedi.
+121	Das kommt infrage.	Bu bir seçenek olabilir.
+122	Das kommt nicht infrage.	Bu söz konusu bile olamaz.
+123	Das hat keine Eile.	Bunun acelesi yok.
+124	Wir müssen uns beeilen.	Acele etmeliyiz.
+125	Lass uns anfangen.	Hadi başlayalım.
+126	Ich gewöhne mich daran.	Buna alışıyorum.
+127	Ich kümmere mich darum.	Bununla ilgileniyorum.
+128	Ich freue mich darauf.	Bunu dört gözle bekliyorum.
+129	Ich freue mich darüber.	Buna seviniyorum.
+130	Ich ärgere mich darüber.	Buna sinirleniyorum.
+131	Ich mache mir Sorgen.	Endişeleniyorum.
+132	Ich erinnere mich daran.	Bunu hatırlıyorum.
+133	Ich habe mich dafür entschieden.	Buna karar verdim.
+134	Ich fange damit an.	Buna başlıyorum.
+135	Ich höre damit auf.	Bunu bırakıyorum.
+136	Ich rechne damit.	Bunu bekliyorum / hesaba katıyorum.
+137	Ich gehe davon aus.	Öyle olduğunu varsayıyorum.
+138	Ich verzichte darauf.	Bundan vazgeçiyorum.
+139	Ich achte darauf.	Buna dikkat ediyorum.
+140	Ich komme damit klar.	Bununla başa çıkabiliyorum.
+141	Ich komme damit nicht zurecht.	Bununla başa çıkamıyorum.
+142	Ich muss das herausfinden.	Bunu öğrenmem gerekiyor.
+143	Ich bringe das in Ordnung.	Bunu düzelteceğim.
+144	Ich muss das erledigen.	Bunu halletmem gerekiyor.
+145	Ich verlasse mich auf dich.	Sana güveniyorum.
+146	Ich interessiere mich dafür.	Bununla ilgileniyorum.
+147	Ich habe davon gehört.	Bunu duydum.
+148	Ich weiß nichts davon.	Bundan haberim yok.
+149	Ich bin damit zufrieden.	Bundan memnunum.
+150	Ich bin dagegen.	Buna karşıyım.
+151	Ehrlich gesagt.	Açıkçası.
+152	Übrigens.	Bu arada.
+153	Eigentlich.	Aslında.
+154	Im Grunde genommen.	Esasında.
+155	Im Allgemeinen.	Genel olarak.
+156	In der Regel.	Genellikle.
+157	Zumindest.	En azından.
+158	Immerhin.	Hiç değilse.
+159	Jedenfalls.	Her hâlükârda.
+160	Irgendwie.	Bir şekilde.
+161	Sowieso.	Zaten.
+162	Ansonsten.	Onun dışında / aksi takdirde.
+163	Allerdings.	Ancak / gerçekten de.
+164	Einerseits ..., andererseits ...	Bir yandan ..., diğer yandan ...
+165	Sowohl ... als auch ...	Hem ... hem de ...
+166	Weder ... noch ...	Ne ... ne de ...
+167	Entweder ... oder ...	Ya ... ya da ...
+168	Abgesehen davon.	Bunun dışında.
+169	Im Gegenteil.	Tam tersine.
+170	Wie auch immer.	Her neyse.
+171	Komm doch mit.	Hadi sen de gel.
+172	Warte mal.	Bir bekle.
+173	Schau mal.	Bir baksana.
+174	Das weißt du ja.	Bunu zaten biliyorsun.
+175	Das ist halt so.	İşte durum böyle.
+176	Dann ist das eben so.	O zaman durum böyle, yapacak bir şey yok.
+177	Was machst du denn?	Ne yapıyorsun peki?
+178	Er kommt wohl später.	Herhalde daha sonra gelecek.
+179	Das ist doch klar.	Bu zaten belli.
+180	Mach einfach weiter.	Devam et işte.
+181	Das kriegen wir hin.	Bunu hallederiz.
+182	Ich komme nicht hinterher.	Yetişemiyorum.
+183	Ich komme nicht dazu.	Buna fırsat bulamıyorum.
+184	Das ist mir aufgefallen.	Bu dikkatimi çekti.
+185	Das hat sich erledigt.	O mesele halloldu / kapandı.
+186	Was meinst du damit?	Bununla ne demek istiyorsun?
+187	Wie meinst du das?	Ne anlamda söylüyorsun?
+188	Habe ich das richtig verstanden?	Doğru mu anladım?
+189	Das habe ich nicht ganz verstanden.	Bunu tam olarak anlamadım.
+190	Ich meine damit, dass ...	Bununla demek istediğim ...
+191	Was ich sagen wollte, ist ...	Söylemek istediğim şey ...
+192	Wie soll ich sagen?	Nasıl desem?
+193	Mir fällt das Wort nicht ein.	Kelime aklıma gelmiyor.
+194	Genau das meine ich.	Tam olarak bunu kastediyorum.
+195	Das meine ich nicht.	Demek istediğim bu değil.
+196	Das sehe ich anders.	Ben farklı düşünüyorum.
+197	Das kann ich nachvollziehen.	Bunu anlayabiliyorum.
+198	Versteh mich nicht falsch.	Beni yanlış anlama.
+199	Wie geht es jetzt weiter?	Şimdi süreç nasıl devam edecek?
+200	Was muss ich beachten?	Neye dikkat etmeliyim?
